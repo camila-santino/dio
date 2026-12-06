@@ -11,6 +11,7 @@
 1. [Desafio Ebook por prompts](desafio-Ebook/readme-ebook.md)
 2. [Desafio Podcast por prompts](desafio-podcast/readme-podcast.md)
 3. [Desafio Simulador de Investimentos](desafio-simulador-investimentos/readme-simulador.md)
+4. [Desafio Simulador de Imposto de Renda](desafio-imposto_de_renda/readme-imposto-de-renda.md)
 
 ---
 
