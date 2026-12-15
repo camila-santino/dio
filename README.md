@@ -12,6 +12,8 @@
 2. [Desafio Podcast por prompts](desafio-podcast/readme-podcast.md)
 3. [Desafio Simulador de Investimentos](desafio-simulador-investimentos/readme-simulador.md)
 4. [Desafio Simulador de Imposto de Renda](desafio-imposto_de_renda/readme-imposto-de-renda.md)
+5. [Desafio Plano de Aula com IA](desafio-plano_de_aula_IA/readme-aula.md)
+6. [Desafio Agente de Atendimento ao Cliente — Celeste](desafio-agente-sac-celeste/readme-sac.md)
 
 ---
 
